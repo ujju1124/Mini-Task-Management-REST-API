@@ -1,5 +1,6 @@
-# Interview-related files (not for public repo)
-INTERVIEW_GUIDE.md
+# Exclude all markdown files except README.md and LICENSE
+*.md
+!README.md
 
 # Python
 __pycache__/
